@@ -1,0 +1,26 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "A3PkI21tb89Kbc4CaAW5Q"
+uri = "file://artifacts/corner-cafe/public/images/eggs-toast.png"
+type = "image"
+title = "Eggs benedict on toast"
+
+[[generated]]
+id = "Rkb8UwlxsLrBxOOuOFu7q"
+uri = "file://artifacts/corner-cafe/public/images/coffee-art.png"
+type = "image"
+title = "Artisan coffee art"
+
+[[generated]]
+id = "LB4fiVKC_wVb7KQUB7PGc"
+uri = "file://artifacts/corner-cafe/public/images/brunch-scene.png"
+type = "image"
+title = "Busy weekend brunch scene"
+
+[[generated]]
+id = "2CmVHWuRHMo2lRE9l1AuK"
+uri = "file://artifacts/corner-cafe/public/images/brekkie-wrap.png"
+type = "image"
+title = "Hearty brekkie wrap"
